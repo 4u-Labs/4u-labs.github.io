@@ -1,13 +1,13 @@
 ---
 layout: post
-title: "Libras Fácil: Tutor Interativo de Libras com 75 Ilustrações, IA Local na Webcam e PWA"
-title_en: "Libras Fácil: Interactive Brazilian Sign Language Tutor with 75 Illustrations, Local Webcam AI, and PWA"
+title: "Libras Fácil: Tutor Interativo de Libras com 1.713 Sinais, IA Local na Webcam e PWA"
+title_en: "Libras Fácil: Interactive Brazilian Sign Language Tutor with 1,713 Signs, Local Webcam AI, and PWA"
 date: 2026-11-29 02:15:00 -0300
 categories: [Educação, Acessibilidade, IA Local]
 tags: [libras, acessibilidade, mediapipe, pwa, educacao, ia-local, open-source, 4uiabr]
 author: "Fabiano Braga // 4U.IA.BR"
-excerpt: "Aprenda Libras gratuitamente direto no navegador com 75 ilustrações didáticas, correção dedo a dedo na webcam via MediaPipe 100% local, Soletrador de Nomes em PNG, Jogo da Memória e cartilhas A4 imprimíveis."
-excerpt_en: "Learn Brazilian Sign Language (Libras) for free in your browser with 75 didactic illustrations, 100% local MediaPipe webcam coaching, Name Speller PNG cards, Memory Game, and printable A4 posters."
+excerpt: "Aprenda Libras gratuitamente direto no navegador com 1.713 sinais em 58 categorias, correção dedo a dedo na webcam via MediaPipe 100% local, Minha Biblioteca, Soletrador de Nomes em PNG e cartilhas A4 imprimíveis."
+excerpt_en: "Learn Brazilian Sign Language (Libras) for free in your browser with 1,713 signs across 58 categories, 100% local MediaPipe webcam coaching, My Library collections, Name Speller PNG cards, and printable A4 posters."
 image: /assets/images/libras.webp
 ---
 
@@ -17,15 +17,15 @@ O **Libras Fácil** é uma plataforma web gratuita, open-source (**GNU AGPL-3.0*
 
 [Acessar Libras Fácil](https://4u.ia.br/app/libras/) · [Código-Fonte no GitHub](https://github.com/4u-Labs/libras) · [Ecossistema 4U.IA.BR](https://4u.ia.br/)
 
-![Libras Fácil — Tutor Interativo de Libras com IA Local e 75 Ilustrações](/assets/images/libras.webp)
+![Libras Fácil — Tutor Interativo de Libras com IA Local e 1.713 Sinais](/assets/images/libras.webp)
 
 ### Funcionalidades em Destaque
 
-- 🖼️ **75 Sinais em Ilustrações Didáticas:** Alfabeto completo (`A–Z + Ç`, incluindo movimentos de `H, J, K, X, Z, Ç`), números `0–9`, Família & Casa, Amigos & Dia a Dia, Saúde & Emergência e Expressões & Diálogos, com setas de movimento, expressões faciais gramaticais e espelhamento instantâneo **Destro / Canhoto**.
-- 📷 **IA 100% Local na Webcam (MediaPipe Hands & Face):** Rastreamento de 21 pontos da mão + expressões faciais direto no navegador, com esqueleto verde/vermelho dedo a dedo e modo **Sem Câmera** por quiz visual.
-- ✍️ **Soletrador de Nomes, Ponte por Voz & Cartão PNG:** Digite seu nome ou fale no microfone para montar a sequência visual em Libras e baixar um cartão PNG pronto para compartilhar.
-- 🖨️ **Pôster & Cartilha A4 Imprimíveis + Kit de Boas-Vindas (`?kit=...`):** Gere links personalizados de sinais para enviar no WhatsApp ou imprima o pôster do alfabeto e a cartilha do kit em folha A4.
-- 🎮 **Arcade 60s, Jogo da Memória Visual & Português L2:** Desafios gamificados para treinar em família e modo bilíngue Libras ➔ Português escrito para apoiar alunos surdos, tudo em um **PWA offline** de apenas ~3,8 MB.
+- 🖼️ **1.713 Sinais em 58 Categorias Temáticas:** Alfabeto completo (`A–Z + Ç`), números, saudações, família, saúde, educação, profissões, tecnologia, cidadania, política, história, religiões, estados do Brasil, países, animais, esportes, música, lazer e cultura surda, com os 5 parâmetros da Libras abaixo de cada imagem e espelhamento instantâneo **Destro / Canhoto**.
+- 📷 **IA 100% Local na Webcam (MediaPipe Hands & Face):** Rastreamento de 21 pontos da mão + expressões faciais direto no navegador, com feedback dedo a dedo e modo **Sem Câmera** com quizzes visuais.
+- ✍️ **Soletrador de Nomes, Ponte por Voz & Cartão PNG:** Digite ou fale no microfone para montar a sequência visual em Libras com reconhecimento de expressões, sinônimos e flexões, e baixe um cartão PNG pronto para compartilhar.
+- 📚 **Minha Biblioteca & Relato Comunitário:** Salve favoritos, organize coleções personalizadas com backup em JSON e envie apontamentos de imagem, significado ou **variação regional** direto pelo botão *Reportar problema* em cada sinal.
+- 🖨️ **Pôster & Cartilha A4 Imprimíveis + Kit de Boas-Vindas (`?kit=...`) & PWA Offline:** Gere links personalizados de sinais para enviar no WhatsApp, imprima cartilhas em folha A4 e use tudo em um **PWA offline** (~61 MB).
 
 [Experimentar Online](https://4u.ia.br/app/libras/) · [Explorar o Perfil 4u-Labs](https://github.com/4u-Labs)
 
@@ -37,15 +37,15 @@ O **Libras Fácil** é uma plataforma web gratuita, open-source (**GNU AGPL-3.0*
 
 [Open Libras Fácil](https://4u.ia.br/app/libras/) · [Source Code on GitHub](https://github.com/4u-Labs/libras) · [4U.IA.BR Ecosystem](https://4u.ia.br/)
 
-![Libras Fácil — Interactive Libras Tutor with Local AI and 75 Illustrations](/assets/images/libras.webp)
+![Libras Fácil — Interactive Libras Tutor with Local AI and 1,713 Signs](/assets/images/libras.webp)
 
 ### Key Features
 
-- 🖼️ **75 Didactic Sign Illustrations:** Full alphabet (`A–Z + Ç` with motion arrows), numbers `0–9`, Family & Home, Friends & Daily Life, Health & Emergency, and Facial Expressions & Dialogues, with instant **Right / Left-Handed** mirroring.
-- 📷 **100% Local Webcam AI (MediaPipe Hands & Face):** Real-time 21-point hand & facial expression tracking inside the browser with finger-by-finger green/red feedback, plus a **No-Camera** visual quiz fallback.
-- ✍️ **Name Speller, Voice Bridge & PNG Card Export:** Type any name or speak a short phrase to build a visual sign strip and export a shareable PNG card.
-- 🖨️ **Printable A4 Poster & Welcome Kit (`?kit=...`):** Share custom sign kits via WhatsApp link or print an A4 Alphabet Poster / Welcome Booklet directly from the browser.
-- 🎮 **60s Arcade Blitz, Visual Memory Game & Portuguese L2:** Gamified family challenges and a bilingual Libras-to-Portuguese mode packaged as a lightweight ~3.8 MB **offline PWA**.
+- 🖼️ **1,713 Signs Across 58 Categories:** Full alphabet (`A–Z + Ç`), numbers, greetings, family, health, education, professions, technology, civics, politics, history, religions, Brazilian states, countries, animals, sports, music, leisure, and Deaf culture, with bilingual 5-parameter descriptions and instant **Right / Left-Handed** mirroring.
+- 📷 **100% Local Webcam AI (MediaPipe Hands & Face):** Real-time 21-point hand & facial expression tracking inside the browser with finger-by-finger feedback, plus a **No-Camera** visual quiz mode.
+- ✍️ **Name Speller, Voice Bridge & PNG Card Export:** Type or speak to build a visual sign strip with expression, synonym, and inflection matching, and export a shareable PNG card.
+- 📚 **My Library & Community Reporting:** Bookmark favorites, organize custom collections with JSON backup/restore, and report image or **regional variation** issues directly from any sign card.
+- 🖨️ **Printable A4 Poster & Welcome Kit (`?kit=...`) + Offline PWA:** Share custom sign kits via link, print A4 alphabet posters or study booklets, and run everything offline as a **PWA** (~61 MB).
 
 [Try Online](https://4u.ia.br/app/libras/) · [Explore 4u-Labs Profile](https://github.com/4u-Labs)
 
