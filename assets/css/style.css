@@ -689,6 +689,33 @@ a:hover {
   margin-bottom: 8px;
 }
 
+.post-body > div[data-lang] p,
+.post-body > div[data-lang] li,
+.post-body > div[data-lang] blockquote,
+.post-body > p,
+.post-body > ul li,
+.post-body > ol li,
+.post-body > blockquote,
+.page-body p,
+.page-body li,
+.page-body blockquote {
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
+
+.post-body img,
+.page-body img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin: 24px 0;
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
+}
+
 .post-body blockquote {
   border-left: 4px solid var(--accent-cyan);
   background: rgba(6, 182, 212, 0.05);
@@ -747,6 +774,9 @@ a:hover {
 .cta-content p {
   color: var(--text-muted);
   margin: 0 0 16px;
+  text-align: left;
+  hyphens: none;
+  -webkit-hyphens: none;
 }
 
 .cta-btn {
