@@ -22,6 +22,7 @@ O **Libras Fácil** é uma plataforma web gratuita, open-source (**GNU AGPL-3.0*
 ### Funcionalidades em Destaque
 
 - 🖼️ **1.713 Sinais em 58 Categorias Temáticas:** Alfabeto completo (`A–Z + Ç`), números, saudações, família, saúde, educação, profissões, tecnologia, cidadania, política, história, religiões, estados do Brasil, países, animais, esportes, música, lazer e cultura surda, com os 5 parâmetros da Libras abaixo de cada imagem e espelhamento instantâneo **Destro / Canhoto**.
+- 🧊 **Aba Personagem 3D (15 Avatares Locais com 5 Dedos):** Fale no microfone ou digite em português (incluindo abreviações como `vc`, `tb`, `obg`) para ver 15 personagens 3D animados (*Vovó Clarice*, *Demolidor*, *Policial*, *Maradona*, *Nina* e outros) sinalizarem em Libras 100% localmente, com carregamento sob demanda e botão *Ver em 3D* nos sinais.
 - 📷 **IA 100% Local na Webcam (MediaPipe Hands & Face):** Rastreamento de 21 pontos da mão + expressões faciais direto no navegador, com feedback dedo a dedo e modo **Sem Câmera** com quizzes visuais.
 - ✍️ **Soletrador de Nomes, Ponte por Voz & Cartão PNG:** Digite ou fale no microfone para montar a sequência visual em Libras com reconhecimento de expressões, sinônimos e flexões, e baixe um cartão PNG pronto para compartilhar.
 - 📚 **Minha Biblioteca & Relato Comunitário:** Salve favoritos, organize coleções personalizadas com backup em JSON e envie apontamentos de imagem, significado ou **variação regional** direto pelo botão *Reportar problema* em cada sinal.
@@ -42,6 +43,7 @@ O **Libras Fácil** é uma plataforma web gratuita, open-source (**GNU AGPL-3.0*
 ### Key Features
 
 - 🖼️ **1,713 Signs Across 58 Categories:** Full alphabet (`A–Z + Ç`), numbers, greetings, family, health, education, professions, technology, civics, politics, history, religions, Brazilian states, countries, animals, sports, music, leisure, and Deaf culture, with bilingual 5-parameter descriptions and instant **Right / Left-Handed** mirroring.
+- 🧊 **3D Character Tab (15 Local 5-Finger Avatars):** Speak into your mic or type in Portuguese (even chat abbreviations like `vc`, `tb`, `obg`) to watch 15 animated 3D characters (*Grandma Clarice*, *Demolidor*, *Police Officer*, *Maradona*, *Nina*, and more) sign in Libras locally on demand, plus a *View in 3D* button on sign cards.
 - 📷 **100% Local Webcam AI (MediaPipe Hands & Face):** Real-time 21-point hand & facial expression tracking inside the browser with finger-by-finger feedback, plus a **No-Camera** visual quiz mode.
 - ✍️ **Name Speller, Voice Bridge & PNG Card Export:** Type or speak to build a visual sign strip with expression, synonym, and inflection matching, and export a shareable PNG card.
 - 📚 **My Library & Community Reporting:** Bookmark favorites, organize custom collections with JSON backup/restore, and report image or **regional variation** issues directly from any sign card.
