@@ -6,14 +6,14 @@ date: 2026-12-07 11:30:00 -0300
 categories: [Retrogaming, Mídia, PWA]
 tags: [tv-retro, anos-80, anos-90, comerciais-antigos, vhs, crt, youtube-api, web-audio, pwa, 4uiabr]
 author: "Fabiano Braga // 4U.IA.BR"
-excerpt: "Conheça o TV Retrô: uma TV de tubo Blaupunkt e videocassete Panasonic NV-G9 fotorrealistas e interativos com 72 comerciais, clipes da MTV e vinhetas dos anos 80/90, visores VFD/LED dinâmicos e gravador de fitas VHS."
-excerpt_en: "Meet TV Retrô: a photorealistic, interactive Blaupunkt CRT TV and Panasonic NV-G9 VCR featuring 72 classic 80s/90s commercials, MTV music videos, TV bumpers, dynamic VFD/LED displays, and custom VHS tapes."
+excerpt: "Conheça o TV Retrô: uma TV de tubo Blaupunkt e videocassete Panasonic NV-G9 fotorrealistas e interativos com 154 vídeos verificados em 8 canais e 5 fitas VHS, visores VFD/LED dinâmicos e gravador de fitas."
+excerpt_en: "Meet TV Retrô: a photorealistic, interactive Blaupunkt CRT TV and Panasonic NV-G9 VCR featuring 154 verified videos across 8 channels and 5 VHS tapes, dynamic VFD/LED displays, and custom VHS tapes."
 image: /assets/images/tv.webp
 ---
 
 <div data-lang="pt" markdown="1">
 
-Inspirado na nostalgia das salas de estar dos anos 80 e 90, o **TV Retrô** transforma o navegador em um conjunto fotorrealista composto por uma **TV CRT Blaupunkt**, um **videocassete Panasonic NV-G9** e um móvel de madeira com fitas VHS clicáveis. Tudo funciona 100% no cliente (*client-side*), sem cadastro e sem rastreamento, usando a **YouTube IFrame Player API** para transmitir 72 comerciais antigos, videoclipes da MTV e vinhetas históricas da TV brasileira.
+Inspirado na nostalgia das salas de estar dos anos 80 e 90, o **TV Retrô** transforma o navegador em um conjunto fotorrealista composto por uma **TV CRT Blaupunkt**, um **videocassete Panasonic NV-G9**, controle remoto compacto e um móvel de madeira com fitas VHS clicáveis. Tudo funciona 100% no cliente (*client-side*), sem cadastro e sem rastreamento, usando a **YouTube IFrame Player API** para transmitir 154 vídeos verificados em 8 canais e 5 fitas VHS (comerciais antigos, clipes da MTV, Rock in Rio 1985, TV brasileira, política e marcos internacionais).
 
 [Acessar TV Retrô](https://4u.ia.br/app/tv/) · [Código-Fonte no GitHub](https://github.com/4u-Labs/tv) · [Ecossistema 4U.IA.BR](https://4u.ia.br/)
 
@@ -32,7 +32,7 @@ Inspirado na nostalgia das salas de estar dos anos 80 e 90, o **TV Retrô** tran
 
 <div data-lang="en" markdown="1">
 
-Inspired by 1980s and 1990s living rooms, **TV Retrô** turns your browser into a photorealistic **Blaupunkt CRT TV**, a **Panasonic NV-G9 VHS VCR**, and a walnut wood media stand with clickable VHS cassettes. Running 100% client-side with zero sign-up or tracking, it uses the official **YouTube IFrame Player API** to stream 72 classic commercials, MTV music videos, and vintage TV bumpers.
+Inspired by 1980s and 1990s living rooms, **TV Retrô** turns your browser into a photorealistic **Blaupunkt CRT TV**, a **Panasonic NV-G9 VHS VCR**, a compact remote control, and a walnut wood media stand with clickable VHS cassettes. Running 100% client-side with zero sign-up or tracking, it uses the official **YouTube IFrame Player API** to stream 154 verified videos across 8 channels and 5 VHS tapes (classic commercials, MTV videos, Rock in Rio 1985, Brazilian TV, politics, and global milestones).
 
 [Open TV Retrô](https://4u.ia.br/app/tv/) · [Source Code on GitHub](https://github.com/4u-Labs/tv) · [4U.IA.BR Ecosystem](https://4u.ia.br/)
 
