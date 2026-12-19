@@ -68,6 +68,12 @@ Não queríamos apenas um "brinquedo de desenho". O CorelClone Pro foi construí
 
 ---
 
+## Atualizações Recentes (Dezembro/2026)
+
+O motor vetorial do CorelClone Pro foi atualizado recentemente com melhorias de estabilidade, precisão em curvas e consistência na exportação de arquivos vetoriais no navegador.
+
+---
+
 ## Reconhecimento Global
 
 O projeto foi listado e destacado oficialmente na plataforma global [AlternativeTo](https://alternativeto.net/software/corelclone-pro/about/) como uma das melhores alternativas leves e privadas ao CorelDRAW.
@@ -133,6 +139,12 @@ We didn't build just a simple drawing toy. CorelClone Pro is engineered for real
 - **Contour Tool (Plotter Cut Lines):** Automated sticker cut borders with magenta hairline outlines, ready for Roland, Mimaki, and Silhouette plotters.
 - **Fountain Fill (F11 Gradient):** Linear and radial color interpolation with classic presets (Real Gold, Silver, Royal Blue, Sunset).
 - **PowerClip™:** In-place vector masking of bitmaps inside any closed geometric shape.
+
+---
+
+## Recent Updates (December 2026)
+
+The CorelClone Pro vector engine was recently updated with improved stability, curve precision, and more consistent browser-side vector exports.
 
 ---
 

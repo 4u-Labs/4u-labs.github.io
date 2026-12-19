@@ -9,6 +9,7 @@ title_en: "PhotoClone Pro: Layered Image Editing with WebGL Acceleration and AI 
 excerpt_en: "A complete Photoshop-style editor in the browser: WebGL 2.0 layer shaders, AI background removal, photo colorizer, and PSD file support."
 ---
 
+<div data-lang="pt" markdown="1">
 
 A edição profissional de fotos no computador sempre foi sinônimo de instaladores pesados, máquinas com refrigeração dedicada e assinaturas recorrentes na casa das centenas de reais ao ano.
 
@@ -61,12 +62,64 @@ Diferente de grandes suítes que cobram créditos caros por cada ação de IA, o
 
 ---
 
-## 3. Compatibilidade e Formatos
+## 3. Compatibilidade, Formatos e Atualizações Recentes
 
 O PhotoClone Pro suporta leitura e gravação de arquivos nos formatos:
 - **PSD:** Abertura e exportação com preservação da estrutura de camadas.
 - **PNG / JPG / WEBP:** Exportação otimizada para web e impressão.
 - **PWA Offline:** Instalação como WebApp leve no Windows, Linux, Mac e Android.
 
+**Atualizações recentes (Dezembro/2026):**
+- Motor de renderização e camadas atualizado com melhorias de compatibilidade e estabilidade.
+- Controles de transformação (alças de redimensionar e girar) habilitados por padrão para camadas e textos selecionados.
+
 Experimente gratuitamente agora mesmo em seu navegador:  
 👉 [https://4u.ia.br/app/photoclone/](https://4u.ia.br/app/photoclone/)
+
+</div>
+
+<div data-lang="en" markdown="1">
+
+Professional photo editing on desktop has long meant massive installers, heavy hardware requirements, and expensive annual subscriptions.
+
+With **PhotoClone Pro**, we set out to build **a Photoshop-style layered editor running 100% in the browser**, with native layers, masks, tone curves, WebGL-accelerated filters, and integrated free AI tools.
+
+---
+
+## 1. WebGL Layer Rendering Engine
+
+When compositing 10 to 20 layers with blend modes (`Multiply`, `Screen`, `Overlay`), transparency masks, and live filters, standard 2D Canvas quickly drops frames.
+
+To keep rendering fluid even on high-resolution files, we built a **WebGL 2.0** shader pipeline:
+
+- Each layer is uploaded as a texture mapped onto a 2D GPU quad.
+- Blend modes execute directly in parallel fragment shaders.
+- Edit history leverages ping-pong video memory buffers for fast Undo (`Ctrl+Z`) without heavy CPU recomputation.
+
+---
+
+## 2. Integrated AI Tools
+
+Instead of charging per-action credits, PhotoClone Pro ships practical AI tools right inside the workspace:
+
+1. **One-Click Background Remover:** Clean segmentation for people, products, and objects with smooth anti-aliased edges.
+2. **Neural B&W Colorization:** Restores realistic skin, sky, and foliage palettes on black-and-white images.
+3. **AI Super Upscale:** Recovers fine detail and sharper edges on older or low-resolution photos.
+
+---
+
+## 3. Formats & Recent Updates
+
+PhotoClone Pro supports:
+- **PSD:** Open and export while preserving layer structure.
+- **PNG / JPG / WEBP:** Optimized export for web and print.
+- **Offline PWA:** Lightweight installation on Windows, Linux, macOS, and Android.
+
+**Recent updates (December 2026):**
+- Updated layer and rendering engine with improved compatibility and stability.
+- Transform controls (resize and rotation handles) enabled cleanly for text and layer editing.
+
+Try it free in your browser:  
+👉 [https://4u.ia.br/app/photoclone/](https://4u.ia.br/app/photoclone/)
+
+</div>

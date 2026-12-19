@@ -17,16 +17,25 @@ Com o **OfficeClone Pro**, desenvolvemos uma suíte de produtividade completa, m
 
 ---
 
-### 1. Uma Suíte Modular com 6 Aplicações Integradas
+### 1. Uma Suíte Modular com 9 Aplicações Integradas
 
 O OfficeClone foi estruturado para substituir a dependência de múltiplos softwares pesados instalados no sistema operacional:
 
-* **📝 WordClone (Documentos de Texto):** Editor de texto avançado com formatação rica, tabelas, contagem de caracteres/palavras, exportação para DOCX, HTML e impressão direta com suporte a réguas técnicas e margens ABNT.
-* **📊 ExcelClone (Planilhas Eletrônicas):** Planilha ágil com fórmulas matemáticas, lógicas e financeiras essenciais, manipulação de células por coordenadas, gráficos dinâmicos e exportação compatível com XLSX e CSV.
+* **📝 WordClone (Documentos de Texto):** Editor de texto avançado com formatação rica, tabelas, comentários, controle de alterações, exportação para DOCX, HTML e impressão direta com suporte a réguas técnicas e margens ABNT.
+* **📊 ExcelClone (Planilhas Eletrônicas):** Planilha ágil com fórmulas matemáticas, lógicas e financeiras, matrizes dinâmicas (`LET`, `SEQUENCE`), gráficos dinâmicos e exportação compatível com XLSX (incluindo gráficos) e CSV.
 * **📽️ PointClone (Apresentações de Slides):** Editor visual de slides com modos de transição, temas modernos, inserção de imagens vetoriais e modo de apresentação em tela cheia (`F11`).
-* **📅 ProjectClone (Gestão de Projetos & Diagramas de Gantt):** Uma alternativa direta ao Microsoft Project. Permite criar cronogramas de obras, vincular tarefas dependentes, calcular caminho crítico e visualizar diagramas de Gantt interativos.
-* **📑 FreePDF (Estação Completa de PDF):** Ferramenta utilitária para mesclar múltiplos PDFs, dividir páginas, comprimir arquivos pesados, extrair imagens e converter documentos sem enviar nenhum byte para servidores externos.
-* **🧠 KeepAI (Anotações Inteligentes & Checklist):** Bloco de notas ultrarrápido com organização por etiquetas, checklists interativos e criptografia local de anotações confidenciais.
+* **📅 ProjectClone (Gestão de Projetos & Diagramas de Gantt):** Uma alternativa direta ao Microsoft Project. Permite criar cronogramas, vincular tarefas dependentes (`FS`, `SS`, `FF`, `SF`), importar recursos e linha de base via XML, calcular caminho crítico e visualizar diagramas de Gantt interativos.
+* **📑 FreePDF (Estação Completa de PDF):** Ferramenta utilitária para mesclar múltiplos PDFs, dividir páginas, comprimir arquivos pesados, extrair imagens e anotar documentos localmente.
+* **🧠 KeepAI (Anotações Inteligentes & Checklist):** Bloco de notas ultrarrápido com organização por etiquetas, checklists interativos e sincronização segura com conta autenticada.
+* **🔷 VisioClone (Diagramas & Fluxogramas):** Criação de diagramas técnicos, fluxogramas e organogramas com conectores, agrupamentos e exportação VSDX.
+* **📋 FormsClone (Formulários & Pesquisas):** Criação e publicação de formulários, coleta de respostas, pontuação e exportação.
+* **🗄️ AccessClone (Banco de Dados Relacional):** Gerenciador de tabelas, consultas SQL, integridade referencial, JOINs e agregações com persistência local.
+
+#### Atualizações recentes (Dezembro/2026)
+
+- **Segurança & Nuvem:** Validação real de tokens Google no servidor para autenticação, separação explícita entre *Salvar* e *Salvar Novo* (evitando sobrescrever documentos) e limpeza segura de cache por prefixo no Service Worker.
+- **Compatibilidade aprimorada:** Preservação de comentários e revisões no DOCX, `LET`/`SEQUENCE` e gráficos no XLSX, além de recursos e linha de base no XML do ProjectClone.
+- **Bilíngue unificado (PT-BR / EN):** Preferência de idioma sincronizada entre os nove aplicativos da suíte e o hub principal.
 
 ---
 
@@ -64,16 +73,25 @@ With **OfficeClone Pro**, we built a comprehensive, lightweight, and modular pro
 
 ---
 
-### 1. A Modular Suite with 6 Integrated Workstations
+### 1. A Modular Suite with 9 Integrated Workstations
 
 OfficeClone was engineered to eliminate bloated desktop installations:
 
-* **📝 WordClone (Document Processing):** Rich text editor with typography controls, responsive tables, word/character counters, DOCX and HTML export, and page-layout rulers.
-* **📊 ExcelClone (Spreadsheets):** Fast, responsive spreadsheet engine with core mathematical and financial formulas, cell coordinate referencing, charts, and XLSX/CSV export.
+* **📝 WordClone (Document Processing):** Rich text editor with typography controls, tables, comments, track changes, DOCX and HTML export, and page-layout rulers.
+* **📊 ExcelClone (Spreadsheets):** Fast, responsive spreadsheet engine with mathematical and financial formulas, dynamic array support (`LET`, `SEQUENCE`), charts, and XLSX (with charts) / CSV export.
 * **📽️ PointClone (Presentations):** Visual slide deck creator with customizable transition effects, theme templates, and full-screen presentation mode (`F11`).
-* **📅 ProjectClone (Project Schedules & Gantt Charts):** An agile browser alternative to MS Project. Build project schedules, define task dependencies, visualize milestones, and render interactive Gantt diagrams.
-* **📑 FreePDF (PDF Utility Station):** Merge multiple documents, split pages, compress oversized attachments, and extract embedded images with zero cloud transmission.
-* **🧠 KeepAI (Smart Notes & Checklists):** Instant scratchpad featuring tags, checklists, and local cryptographic storage for sensitive tasks.
+* **📅 ProjectClone (Project Schedules & Gantt Charts):** An agile browser alternative to MS Project. Build schedules, link task dependencies (`FS`, `SS`, `FF`, `SF`), import resources and baselines via XML, calculate critical paths, and render interactive Gantt diagrams.
+* **📑 FreePDF (PDF Utility Station):** Merge multiple documents, split pages, compress oversized attachments, annotate, and extract embedded images locally.
+* **🧠 KeepAI (Smart Notes & Checklists):** Instant scratchpad featuring tags, checklists, and secure authenticated sync.
+* **🔷 VisioClone (Diagrams & Flowcharts):** Build flowcharts and technical diagrams with connectors, grouping, and VSDX export.
+* **📋 FormsClone (Forms & Surveys):** Create and publish forms, collect responses, score quizzes, and export results.
+* **🗄️ AccessClone (Relational Database):** Local database manager supporting SQL queries, foreign keys, JOINs, and aggregations.
+
+#### Recent Updates (December 2026)
+
+- **Security & Cloud Reliability:** Server-side Google token validation, explicit separation between *Save* and *Save As New*, and app-scoped Service Worker cache cleanup.
+- **Improved Compatibility:** Comments and track changes preserved in DOCX, `LET`/`SEQUENCE` and charts in XLSX, plus resources and baselines in ProjectClone XML imports.
+- **Unified Bilingual Experience (PT-BR / EN):** Language preference persisted cleanly across all nine apps and the hub.
 
 ---
 
