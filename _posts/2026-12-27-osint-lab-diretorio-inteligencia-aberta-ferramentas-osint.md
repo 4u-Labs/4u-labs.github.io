@@ -2,7 +2,7 @@
 layout: post
 title: "OSINT Lab: Diretório Bilíngue de Inteligência Aberta com 374 Ferramentas Web e Utilitários 4u-Labs"
 title_en: "OSINT Lab: Bilingual Open Source Intelligence Directory with 374 Web Tools and 4u-Labs Utilities"
-date: 2026-12-27 20:15:00 -0300
+date: 2026-12-27 20:10:00 -0300
 categories: [Segurança, Privacidade, OSINT]
 tags: [osint, osint-lab, geoint, socmint, privacidade, opsec, pwa, 4uiabr]
 author: "Fabiano Braga // 4U.IA.BR"
